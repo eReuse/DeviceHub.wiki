@@ -1,4 +1,4 @@
-DeviceHub uses Python-Eve, which exposes a full API. The system is RESTFUL using HATEOAS and a very limited, for now, subset of JSON-LD.
+DeviceHub uses Python-Eve, which exposes a full API. The system is RESTFUL using HATEOAS, partially extends Schema.org, and uses a very limited (for now) subset of JSON-LD.
 We use '@type' to set a type of object and '_id' to identify it.
 
 Some DeviceHub can have turned on documentation for the API. As an example, we recommend taking a look at the API of [devicetag.io](https://api.devicetag.io/docs).
