@@ -1,4 +1,3 @@
-# API
 DeviceHub uses Python-Eve, which exposes a full API. The system is RESTFUL using HATEOAS and a very limited, for now, subset of JSON-LD.
 We use '@type' to set a type of object and '_id' to identify it.
 
