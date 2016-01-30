@@ -3,6 +3,9 @@ We use '@type' to set a type of object and '_id' to identify it.
 
 Some DeviceHub can have turned on documentation for the API. As an example, we recommend taking a look at the API of [devicetag.io](https://api.devicetag.io/docs).
 
+Build under Python-Eve, you can always [filter](http://python-eve.org/features.html#filtering),
+[order](http://python-eve.org/features.html#sorting), and [embed](http://python-eve.org/features.html#embedded-resource-serialization) the results of any GET.
+
 ## Login
 Prior to use the API, you need first to perform login.
 
