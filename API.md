@@ -3,8 +3,30 @@ We use '@type' to set a type of object and '_id' to identify it.
 
 Some DeviceHub can have turned on documentation for the API. As an example, we recommend taking a look at the API of [devicetag.io](https://api.devicetag.io/docs).
 
-Build under Python-Eve, you can always [filter](http://python-eve.org/features.html#filtering),
+Built under Python-Eve, you can always [filter](http://python-eve.org/features.html#filtering),
 [order](http://python-eve.org/features.html#sorting), and [embed](http://python-eve.org/features.html#embedded-resource-serialization) the results of any GET.
+
+## General considerations about the API
+First, read about [the general info](https://github.com/eReuse/DeviceHub#general-info) and the [events](https://github.com/eReuse/DeviceHub#events).
+
+You can [filter](http://python-eve.org/features.html#filtering),
+[order](http://python-eve.org/features.html#sorting), and [embed](http://python-eve.org/features.html#embedded-resource-serialization) in any GET, and **we advice** using it.
+
+Altough you can see many available resources in the API, the only resources that you should use are:
+
+| Action | Description |
+| --- | --- |
+| GET /devices | Retreive devices. See [working with devices](https://github.com/eReuse/DeviceHub/wiki/API#working-with-devices) |
+| GET /devices/{_id} | Retreive a device. |
+| GET /events | Retreive events. |
+| GET /events/{_id} | Retreive an event. |
+| GET /accounts | Look for accounts. |
+| GET, PATCH /account/{_id or email} | Work with your account. |
+| GET /places | Retreive places. |
+| GET, POST, PATCH /places/{_id} | Work with a place. Set the 'devices' array in a place with PATCH to update the devices that are in a place. |
+| POST /snapshot | Default method to create and update devices using the files generated from DeviceInventory. See [working with devices](https://github.com/eReuse/DeviceHub/wiki/API#working-with-devices) |
+
+We will add more things to this list :smiley:
 
 ## Login
 Prior to use the API, you need first to perform login.
