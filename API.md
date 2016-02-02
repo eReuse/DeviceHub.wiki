@@ -12,7 +12,7 @@ First, read about [the general info](https://github.com/eReuse/DeviceHub#general
 You can [filter](http://python-eve.org/features.html#filtering),
 [order](http://python-eve.org/features.html#sorting), and [embed](http://python-eve.org/features.html#embedded-resource-serialization) in any GET, and **we advice** using it.
 
-Altough you can see many available resources in the API, the only resources that you should use are:
+The API is in an early-stage. You can see many available resources, however not all of them are tested. You just should use the following ones, and everything is going to be ok:
 
 | Action | Description |
 | --- | --- |
